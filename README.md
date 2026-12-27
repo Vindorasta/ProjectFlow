@@ -46,6 +46,44 @@ npm run lint     # periksa kualitas kode
 | Sumber Daya          | CRUD personel (nama, peran, email, telepon, kapasitas, biaya/hari, catatan) + assignment ke tugas             | Selesai |
 | Kalender Kerja       | Pilihan hari kerja, jam kerja, mata uang, CRUD hari libur, pratinjau bulan, kalkulator durasi kerja           | Selesai |
 
+## Tampilan UI
+
+### Dashboard
+
+![Dashboard](tampilan_ui/01-Dashboard.png)
+
+### Manajemen Proyek
+
+![Manajemen Proyek](tampilan_ui/02-Manajemen-Projek.png)
+
+### Daftar Tugas
+
+![Daftar Tugas](tampilan_ui/03-Daftar-Tugas.png)
+
+### Gantt Chart
+
+![Gantt Chart](tampilan_ui/04-GanttChart.png)
+
+### Diagram Jaringan
+
+![Diagram Jaringan](tampilan_ui/05-Diagram-Jaringan.png)
+
+### Jalur Kritis
+
+![Jalur Kritis](tampilan_ui/06-Critical-Path.png)
+
+### Dependensi Tugas
+
+![Dependensi Tugas](tampilan_ui/07-Dependensi-Tugas.png)
+
+### Sumber Daya
+
+![Sumber Daya](tampilan_ui/08-Resources.png)
+
+### Kalender Kerja
+
+![Kalender Kerja](tampilan_ui/09-Kalender-Kerja.png)
+
 ### Cara kerja mesin penjadwalan
 
 - Durasi tugas dihitung dalam **hari kerja** sesuai kalender aktif (hari kerja per minggu + hari libur).
